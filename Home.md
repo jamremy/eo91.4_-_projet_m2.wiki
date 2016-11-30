@@ -1,4 +1,4 @@
-# EO91.4 - Projet Projet Master Informatique 2    
+# EO91.4 - Projet Master Informatique 2    
 **Enseignement** : EO91.4 - Intelligence Artificielle et Fouille de Données    
 **Année Universitaire** : 2016/2017    
 **Université** : Université des Antilles    
